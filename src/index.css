@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+    background-color: #09090b;
+    color: #e7dfd1;
+    overflow-x: hidden;
+  }
+}
+
+/* ==================== UNDERGROUND DARK INDIE COMIC DESIGN SYSTEM ==================== */
+
+.font-engraved {
+  font-family: 'Cinzel Decorative', 'Uncial Antiqua', 'Noto Serif SC', serif;
+}
+
+.font-calligraphy {
+  font-family: 'Noto Serif SC', 'Kaiti SC', 'STKaiti', serif;
+}
+
+/* Halftone & Woodcut Paper Grain */
+.comic-halftone {
+  background-image: radial-gradient(rgba(214, 203, 181, 0.06) 1.25px, transparent 1.25px);
+  background-size: 10px 10px;
+}
+
+.comic-halftone-dark {
+  background-image: radial-gradient(rgba(9, 9, 11, 0.42) 1.4px, transparent 1.4px);
+  background-size: 7px 7px;
+}
+
+/* Primary Ink-Outlined Aged Parchment-Stone Panel (NO rounded-xl, NO backdrop-blur) */
+.ink-panel {
+  background: linear-gradient(180deg, #292524 0%, #1c1917 100%);
+  border: 3px solid #09090b;
+  border-radius: 2px 6px 3px 5px;
+  box-shadow: 4px 5px 0px #09090b;
+}
+
+/* Aged Parchment Highlight Tag */
+.parchment-tag {
+  background: linear-gradient(180deg, #dfd4be 0%, #c8b89b 100%);
+  color: #09090b;
+  border: 2.5px solid #09090b;
+  border-radius: 2px 5px 2px 4px;
+  box-shadow: 3px 3px 0px #09090b;
+}
+
+/* Pinned Torn Parchment Note (Boss Intent & Warnings) */
+.parchment-note {
+  background: linear-gradient(165deg, #e7dec8 0%, #cdbca0 100%);
+  color: #09090b;
+  border: 3px solid #09090b;
+  border-radius: 3px 2px 6px 2px;
+  box-shadow: 4px 5px 0px #09090b;
+}
+
+/* Hand-Cut Jagged Ink Fill Trough */
+.ink-fill-jagged {
+  clip-path: polygon(0% 0%, 98% 0%, 100% 25%, 97% 52%, 100% 78%, 97% 100%, 0% 100%);
+}
+
+/* Hexagonal Norse Rune Token (Matches Card Cost Emblem!) */
+.hex-rune-token {
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+}
+
+/* High-Contrast Outlined Comic Numerals */
+.ink-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 900;
+  -webkit-text-stroke: 1px #09090b;
+  paint-order: stroke fill;
+  text-shadow: 2px 2px 0px #09090b;
+}
+
+.comic-text-stroke {
+  -webkit-text-stroke: 2px #09090b;
+  paint-order: stroke fill;
+  text-shadow: 4px 4px 0px #09090b;
+}
+
+.comic-text-stroke-lg {
+  -webkit-text-stroke: 3.5px #09090b;
+  paint-order: stroke fill;
+  text-shadow: 6px 6px 0px #09090b;
+}
+
+.comic-text-stroke-sm {
+  -webkit-text-stroke: 1.5px #09090b;
+  paint-order: stroke fill;
+  text-shadow: 2px 2px 0px #09090b;
+}
+
+/* Gentle Liquid Wave */
+@keyframes liquid-sway {
+  0%, 100% { transform: translateX(-4px) scaleY(1); }
+  50% { transform: translateX(4px) scaleY(1.04); }
+}
+
+.animate-liquid {
+  animation: liquid-sway 2.2s ease-in-out infinite;
+}
+
+/* Victory B&W Invert Flash */
+.victory-invert {
+  filter: invert(1) contrast(1.6) grayscale(1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #141110;
+}
+::-webkit-scrollbar-thumb {
+  background: #785a3a;
+  border: 2px solid #09090b;
+}
