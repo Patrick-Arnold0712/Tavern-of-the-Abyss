@@ -29,3 +29,6 @@ Thumbs.db
 
 # IMPORTANT: All formal game artwork, cards, enemies, VFX, videos & audio under public/assets/ ARE tracked!
 !public/assets/
+
+# Separate Godot 4 project directory
+tavern-of-the-abyss/

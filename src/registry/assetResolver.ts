@@ -36,11 +36,13 @@ export function resolvePluginAssetCandidates(imagePath?: string): string[] {
   if (imagePath.startsWith('data:') || imagePath.startsWith('http://') || imagePath.startsWith('https://')) {
     return [imagePath];
   }
-  const normalized = imagePath.startsWith('/assets/')
+  const normalized = imagePath.startsWith('./assets/')
     ? imagePath
+    : imagePath.startsWith('/assets/')
+    ? `.${imagePath}`
     : imagePath.startsWith('/')
-    ? imagePath
-    : `/assets/${imagePath.replace(/^public\/assets\//, '')}`;
+    ? `.${imagePath}`
+    : `./assets/${imagePath.replace(/^public\/assets\//, '')}`;
 
   const candidates = [normalized];
   if (normalized.endsWith('.png')) {

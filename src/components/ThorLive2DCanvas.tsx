@@ -48,7 +48,7 @@ export const ThorLive2DCanvas: React.FC<ThorLive2DCanvasProps> = ({
     let lastTime = performance.now();
     let disposed = false;
 
-    fetch('/assets/thor/rig.json')
+    fetch('./assets/thor/rig.json')
       .then((res) => res.json())
       .then((rig: ThorRigConfig) => renderer.loadRigTextures(rig))
       .then(() => {

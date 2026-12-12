@@ -21,15 +21,15 @@ type SfxSampleKey =
   | 'wood_thud';
 
 const SFX_SAMPLE_URLS: Record<SfxSampleKey, string> = {
-  hit_punch: '/assets/audio/sfx/sfx_hit_punch.ogg',
-  hit_heavy: '/assets/audio/sfx/sfx_hit_heavy.ogg',
-  boss_slam: '/assets/audio/sfx/sfx_boss_slam.ogg',
-  glass_shatter: '/assets/audio/sfx/sfx_glass_shatter.ogg',
-  ice_clink: '/assets/audio/sfx/sfx_ice_clink.ogg',
-  ice_reflect: '/assets/audio/sfx/sfx_ice_reflect.ogg',
-  shield_clang: '/assets/audio/sfx/sfx_shield_clang.ogg',
-  service_bell: '/assets/audio/sfx/sfx_service_bell.ogg',
-  wood_thud: '/assets/audio/sfx/sfx_wood_thud.ogg',
+  hit_punch: './assets/audio/sfx/sfx_hit_punch.ogg',
+  hit_heavy: './assets/audio/sfx/sfx_hit_heavy.ogg',
+  boss_slam: './assets/audio/sfx/sfx_boss_slam.ogg',
+  glass_shatter: './assets/audio/sfx/sfx_glass_shatter.ogg',
+  ice_clink: './assets/audio/sfx/sfx_ice_clink.ogg',
+  ice_reflect: './assets/audio/sfx/sfx_ice_reflect.ogg',
+  shield_clang: './assets/audio/sfx/sfx_shield_clang.ogg',
+  service_bell: './assets/audio/sfx/sfx_service_bell.ogg',
+  wood_thud: './assets/audio/sfx/sfx_wood_thud.ogg',
 };
 
 export const BGM_META: Record<BgmScene, { label: string; subtitle: string; url: string; baseVolume: number }> = {
